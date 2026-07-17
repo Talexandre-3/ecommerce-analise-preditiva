@@ -5,3 +5,6 @@ data/processed/*.csv
 data/processed/*.db
 __pycache__/
 .ipynb_checkpoints/
+CLAUDE.md
+
+CLAUDE.md
